@@ -1,0 +1,243 @@
+{
+  "risk_model": {
+    "features": [
+      "age",
+      "chronic_flag",
+      "length_of_stay_hours",
+      "days_since_registration",
+      "visit_frequency",
+      "avg_los_per_patient",
+      "visit_month",
+      "visit_quarter",
+      "visit_dayofweek",
+      "is_weekend",
+      "gender",
+      "city",
+      "insurance_provider",
+      "department",
+      "visit_type"
+    ],
+    "numeric": [
+      "age",
+      "chronic_flag",
+      "length_of_stay_hours",
+      "days_since_registration",
+      "visit_frequency",
+      "avg_los_per_patient",
+      "visit_month",
+      "visit_quarter",
+      "visit_dayofweek",
+      "is_weekend"
+    ],
+    "categorical": [
+      "gender",
+      "city",
+      "insurance_provider",
+      "department",
+      "visit_type"
+    ],
+    "target": "risk_score",
+    "numeric_ranges": {
+      "age": [
+        0,
+        120
+      ],
+      "chronic_flag": [
+        0,
+        1
+      ],
+      "length_of_stay_hours": [
+        0,
+        500
+      ],
+      "days_since_registration": [
+        0,
+        3650
+      ],
+      "visit_frequency": [
+        0,
+        200
+      ],
+      "avg_los_per_patient": [
+        0,
+        500
+      ],
+      "visit_month": [
+        1,
+        12
+      ],
+      "visit_quarter": [
+        1,
+        4
+      ],
+      "visit_dayofweek": [
+        0,
+        6
+      ],
+      "is_weekend": [
+        0,
+        1
+      ]
+    },
+    "allowed_categories": {
+      "gender": [
+        "M",
+        "F"
+      ],
+      "city": [
+        "Hyderabad",
+        "Bangalore",
+        "Delhi",
+        "Pune",
+        "Mumbai",
+        "Chennai"
+      ],
+      "insurance_provider": [
+        "MediCareX",
+        "CareOne",
+        "HealthPlus",
+        "SecureLife"
+      ],
+      "department": [
+        "General",
+        "ER",
+        "Neurology",
+        "Orthopedics",
+        "Cardiology",
+        "ICU"
+      ],
+      "visit_type": [
+        "ER",
+        "OPD",
+        "ICU"
+      ]
+    }
+  },
+  "claim_model": {
+    "features": [
+      "age",
+      "chronic_flag",
+      "length_of_stay_hours",
+      "billed_amount",
+      "days_since_registration",
+      "visit_frequency",
+      "avg_los_per_patient",
+      "provider_rejection_rate",
+      "billed_vs_dept_avg",
+      "billing_month",
+      "days_visit_to_billing",
+      "gender",
+      "city",
+      "insurance_provider",
+      "department",
+      "visit_type",
+      "risk_score"
+    ],
+    "numeric": [
+      "age",
+      "chronic_flag",
+      "length_of_stay_hours",
+      "billed_amount",
+      "days_since_registration",
+      "visit_frequency",
+      "avg_los_per_patient",
+      "provider_rejection_rate",
+      "billed_vs_dept_avg",
+      "billing_month",
+      "days_visit_to_billing"
+    ],
+    "categorical": [
+      "gender",
+      "city",
+      "insurance_provider",
+      "department",
+      "visit_type",
+      "risk_score"
+    ],
+    "target": "claim_status",
+    "numeric_ranges": {
+      "age": [
+        0,
+        120
+      ],
+      "chronic_flag": [
+        0,
+        1
+      ],
+      "length_of_stay_hours": [
+        0,
+        500
+      ],
+      "billed_amount": [
+        0,
+        1000000
+      ],
+      "days_since_registration": [
+        0,
+        3650
+      ],
+      "visit_frequency": [
+        0,
+        200
+      ],
+      "avg_los_per_patient": [
+        0,
+        500
+      ],
+      "provider_rejection_rate": [
+        0.0,
+        1.0
+      ],
+      "billed_vs_dept_avg": [
+        0.0,
+        20.0
+      ],
+      "billing_month": [
+        1,
+        12
+      ],
+      "days_visit_to_billing": [
+        0,
+        365
+      ]
+    },
+    "allowed_categories": {
+      "gender": [
+        "M",
+        "F"
+      ],
+      "city": [
+        "Hyderabad",
+        "Bangalore",
+        "Delhi",
+        "Pune",
+        "Mumbai",
+        "Chennai"
+      ],
+      "insurance_provider": [
+        "MediCareX",
+        "CareOne",
+        "HealthPlus",
+        "SecureLife"
+      ],
+      "department": [
+        "General",
+        "ER",
+        "Neurology",
+        "Orthopedics",
+        "Cardiology",
+        "ICU"
+      ],
+      "visit_type": [
+        "ER",
+        "OPD",
+        "ICU"
+      ],
+      "risk_score": [
+        "Low",
+        "Medium",
+        "High"
+      ]
+    }
+  }
+}

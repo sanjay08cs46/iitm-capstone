@@ -1,0 +1,12 @@
+feature,type,psi,ks_stat,p_value,drift_flag,interpretation
+age,numeric,0.0021,0.0138,0.4687,STABLE,"PSI=0.002 (STABLE); KS=0.014, p=0.469"
+length_of_stay_hours,numeric,0.0023,0.0168,0.2377,STABLE,"PSI=0.002 (STABLE); KS=0.017, p=0.238"
+days_since_registration,numeric,2.7446,0.5889,0.0,SIGNIFICANT,"PSI=2.745 (SIGNIFICANT); KS=0.589, p=0.000"
+visit_frequency,numeric,0.2342,0.2006,0.0,MODERATE,"PSI=0.234 (MODERATE); KS=0.201, p=0.000"
+avg_los_per_patient,numeric,0.0254,0.0301,0.0022,STABLE,"PSI=0.025 (STABLE); KS=0.030, p=0.002"
+billed_amount,numeric,0.0031,0.0255,0.0152,STABLE,"PSI=0.003 (STABLE); KS=0.025, p=0.015"
+department,categorical,0.002,,0.0734,STABLE,PSI=0.002 (STABLE); Chi2 p=0.073
+visit_type,categorical,0.0001,,0.8686,STABLE,PSI=0.000 (STABLE); Chi2 p=0.869
+insurance_provider,categorical,0.0016,,0.0416,STABLE,PSI=0.002 (STABLE); Chi2 p=0.042
+city,categorical,0.0021,,0.0638,STABLE,PSI=0.002 (STABLE); Chi2 p=0.064
+gender,categorical,0.0002,,0.3361,STABLE,PSI=0.000 (STABLE); Chi2 p=0.336
